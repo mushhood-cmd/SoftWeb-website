@@ -1,3 +1,10 @@
+.ab{
+    color: aquamarine;
+}
+
+
+
+
 body{
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
@@ -25,7 +32,6 @@ nav ul{
     box-shadow: blueviolet;
     position: sticky;
     top: 0;
-    z-index: 1000;
     padding-top: 20px;
     padding-bottom: 20px;
     padding-left: 30px;
@@ -101,11 +107,7 @@ nav ul{
 }
 
 .hero{
-    background-image: url("https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
-    background-size: cover;
-    color: rgb(0, 0, 0);
-    background-repeat: no-repeat;
-
+    background-color: blue;
 }
 
 
@@ -123,16 +125,17 @@ nav ul{
 .hero-content h1{
     text-align: center;
     font-size: 40px;
+    color: aqua;
 }
 
 .hero-content p{
     text-align: center;   
     font-size: 25px;
+    color: white;
 }
 
 .intro-section{
-    background-image: url("web.webp");
-    background-size: cover;
+    background-color:darkred;
     color:darkgrey;
 }
 
@@ -142,28 +145,24 @@ nav ul{
 }
 
 .abou{
-    background-image: url("web.webp");
-    background-size: cover;
+    background-color: azure;
     color:darkblue;
     text-align: center;
 }
 
 .man{
-    background-image: url("proj.jpg");
-    background-size: cover;
+    background-color: cornflowerblue;
     color: wheat;
     text-align: center;
 }
 
 .proj{
-    background-image: url("projects.jpg");
-    background-size: cover;
+    background-color: burlywood;
     text-align: center;
-    color:blue;
+    color:darkcyan;
 }
 
 .cont{
     text-align: center;
-    background-image: url("contact.jpg");
-    background-size: cover;
+    background-color:darkgrey;
 }
